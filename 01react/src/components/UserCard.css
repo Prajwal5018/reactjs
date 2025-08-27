@@ -1,0 +1,12 @@
+.user-container {
+    background-color: antiquewhite;
+    padding: 20px;
+    color: black;
+    
+    
+
+}
+#user-img {
+    height: 50%;
+    border-radius: 50%;
+}
